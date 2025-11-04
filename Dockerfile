@@ -4,4 +4,4 @@ COPY app/package.json ./package.json
 RUN npm install
 COPY app/ .
 EXPOSE 3000
-CMD ["node", "server.js"]
+CMD ["node","server.js"]

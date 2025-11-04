@@ -1,8 +1,1 @@
-{
-  "name": "devops-mini",
-  "version": "1.0.0",
-  "scripts": {
-    "start": "node app/server.js"
-  },
-  "dependencies": {}
-}
+{ "name":"devops-mini","version":"1.0.0","scripts":{"start":"node app/server.js"} }

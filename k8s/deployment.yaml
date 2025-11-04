@@ -14,6 +14,6 @@ spec:
     spec:
       containers:
       - name: web
-        image: sahilsalunkhe_12/devops-mini:latest
+        image: YOUR_DOCKER_USER/devops-mini:latest
         ports:
         - containerPort: 3000
